@@ -1,0 +1,6 @@
+.vscode
+*/csv_output_dir/
+.env
+.claude
+*/temp/
+__pycache__/

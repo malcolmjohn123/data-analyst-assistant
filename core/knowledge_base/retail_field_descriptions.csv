@@ -1,0 +1,49 @@
+dataset,field_name,description
+orders,ORDER_ID,Unique identifier for a specific customer order; used to link order records across systems.
+orders,SKU,Stock Keeping Unit; a unique product identifier representing a specific item variation.
+orders,SHIPMENT_DATE,Date on which the order or order line was shipped from the warehouse or store.
+orders,SHIPPED_QTY,Number of units of the product shipped to the customer.
+orders,CUSTOMER_ACCOUNT,Unique customer identifier in the retail system.
+orders,ITEM_DESCRIPTION,Text description of the product as listed in the order.
+orders,UNIT_SELLING_PRICE,Selling price per unit of the product at the time of order.
+orders,SALE_LOCATION,"Location or sales channel where the order was placed (e.g., online store, physical location)."
+orders,ORDER_CREATION_DATE,Date on which the order was placed in the system.
+orders,SALE_TYPE,"Category of sale, such as regular, promotional, or wholesale."
+orders,FULFILLMENT_METHOD,"Method used to fulfill the order (e.g., ship from warehouse, ship from store, in-store pickup)."
+orders,SHIPPING_CARRIER,Name of the logistics or courier company delivering the order.
+orders,COUNTRY_ISO,Two- or three-letter ISO code representing the shipping destination country.
+orders,SHIPPED_FROM_LOCATION,Physical origin location from which the order was shipped.
+orders,CUST_SHIPPING_COST,Amount charged to the customer for shipping the order.
+orders,ORDER_DELIVERY_DATE,Date on which the order was delivered to the customer.
+orders,ORDER_LINE_STATUS,"Current status of the order line (e.g., shipped, delivered, cancelled, returned)."
+orders,COD_SUBPEDIDO_ECOMM,Internal e-commerce sub-order code used for tracking split shipments or partial orders.
+returns,ORIGINAL_ORDER_ID,Identifier of the original order associated with the returned item(s).
+returns,SKU,Stock Keeping Unit; unique product identifier for the returned item.
+returns,RETURNED_QTY,Quantity of the product returned by the customer.
+returns,RETURN_DATE,Date when the returned item was received by the retailer.
+returns,RETURN_REASON,"Stated reason for the return (e.g., defective, wrong item, customer dissatisfaction)."
+returns,REFUND_AMOUNT,Amount refunded to the customer for the return.
+returns,RETURN_INITIATED_DATE,Date when the customer initiated the return process.
+returns,RETURN_CHANNEL,"Channel through which the return was processed (e.g., online portal, in-store)."
+returns,ID_DEVOLUCION_ECOMMERCE,Unique identifier for the e-commerce return transaction.
+products,BRAND,Brand name of the product.
+products,SKU,Stock Keeping Unit; unique product identifier within the product catalog.
+products,MODEL,Model name or number of the product.
+products,QUALITY,"Quality grade or specification of the product (e.g., premium, standard)."
+products,COLOR,Product’s primary color code or name.
+products,SIZE,"Size of the product (e.g., S, M, L, numerical sizes)."
+products,PRODUCT,General product name or title.
+products,SECTION,"Product’s retail section or category in the store (e.g., menswear, electronics)."
+products,FAMILY,Higher-level grouping of related products within the assortment.
+products,MERCHANDISING_CLASSIFICATION,Internal merchandising code used for categorizing products.
+products,DESCRIPTION,Detailed textual description of the product.
+products,PURCHASE_GROUP,Internal procurement grouping for vendor ordering purposes.
+products,COMMERCIAL_ATTRIBUTE,"Specific product feature used for commercial categorization (e.g., season, campaign)."
+products,CAMPAIGN,Marketing campaign or promotion associated with the product.
+products,COLOR_DESCRIPTION,Human-readable description of the product’s color.
+suppliers,VENDOR_ID,Unique identifier for the product’s supplier or vendor.
+suppliers,SKU,Stock Keeping Unit; unique product identifier linked to supplier records.
+suppliers,COD_MODEL,Supplier’s internal code for the product model.
+suppliers,COD_QUALITY,Supplier’s internal code for product quality specification.
+suppliers,COD_COLOR,Supplier’s internal code for product color.
+suppliers,ROPA_CALZADO,Category indicator specifying whether the product is clothing (ropa) or footwear (calzado).

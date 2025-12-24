@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-community
+sqlalchemy 
+snowflake
+snowflake-sqlalchemy
+snowflake-snowpark-python
+jupyter_bokeh
+streamlit
+faiss-cpu
+python-dotenv
+boto3
+langchain_aws
